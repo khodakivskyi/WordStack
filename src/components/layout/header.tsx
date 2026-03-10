@@ -1,8 +1,9 @@
 import Link from "next/link";
-import ThemeSelector from "@/components/theme-selector";
+import ThemeSelector from "@/components/ui/theme-selector";
 
 const navLinks = [
-    { label: "f", href: "#" },
+    { label: "New word", href: "/words/new" },
+    { label: "Words list", href: "/words" },
 ]
 
 export default function Header() {
